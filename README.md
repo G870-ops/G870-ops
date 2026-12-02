@@ -9,7 +9,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=800&color=00FFFF&center=true&vCenter=true&width=750&lines=Welcome+to+My+Cyberpunk+GitHub+Profile;Full-Stack+MERN+%26+Native+Android+Developer;Building+Real-Time+WebSockets+%26+Edge+AI+Apps;AI+%7C+Robotics+%7C+IoT+Explorer;Open+Source+Contributor+%26+Problem+Solver"/>
 </p>
 
-<!-- ==================== LIVE STATUS & QUICK BADGES ==================== -->
+
 <p align="center">
   <a href="https://portfolio-goutam-gupta.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Live_Portfolio-00FFFF?style=for-the-badge&logo=vercel&logoColor=000000"/>
@@ -32,7 +32,12 @@
 # 🧠 Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,ts,nodejs,express,react,mongodb,mysql,androidstudio,git,github,linux,vscode"/>
+  <img src="https://skillicons.dev/icons?i=java,python,html,css,js,ts,nodejs,express,react,mongodb,mysql,androidstudio,git,github,linux,vscode"
+        Frontend & UI: React.js, Vite, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap
+        Backend & Real-Time: Node.js, Express.js, RESTful APIs, WebSockets, JWT Authentication, Nodemailer
+        Mobile & Edge AI: Android Studio, Java, Kotlin, Android SDK, Material 3, Firebase, TensorFlow Lite, OpenCV
+        Databases & Cloud: MongoDB Atlas, MySQL, Vercel
+        APIs, Analytics & Tools: Gemini API, Stripe API, Postman, Git, GitHub, Power BI, Linux, VS Code/>
 </p>
 
 ---
@@ -82,7 +87,7 @@
 🔹 Event Booking Web App (Invitor)  
 🔹 School Management System Web App  
 🔹 Flat Booking Android & Web App  
-🔹 Indian Oil Corporation Limited (IOCL) Management Web App  
+🔹 Cow Business Calcultor App  
 
 ---
 
@@ -102,14 +107,14 @@
 
 ---
 
-# ⚡ Visitor Counter
+#  Visitor Counter
 
 <p align="center">
-  <img src="https://gpvc.arturio.dev/G870-ops" alt="Visitor Counter"/>
+  <img src="https://komarev.com/ghpvc/?username=G870-ops&label=PROFILE+VIEWS&color=00ffff&style=for-the-badge" alt="Visitor Counter"/>
 </p>
 
 ---
 
 # 🌌 Cyberpunk Quote
 
-> "The future belongs to those who build it." 🚀
+> "The future belongs to those who build it." 
