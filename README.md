@@ -20,12 +20,22 @@
 
 # 🌌 About Me
 
-👨‍💻 Information Technology Engineering Student  
-📱 Android Developer (Java, Kotlin)  
-🌐 Web Developer (HTML, CSS, JavaScript, TypeScript, Node.js, Express.js, React, MongoDB, MySQL)  
-🤖 Robotics & IoT Enthusiast  
-🧠 Learning AI, Machine Learning, Distributed Systems, Data Structures & Algorithms, Operating Systems  
-🚀 Passionate about building futuristic technology  
+Hey, I'm **Goutam** — an **Information Technology Engineering student** who enjoys turning ideas into fast, working software and hardware prototypes. I care less about buzzwords and more about building things that actually ship, whether that is a full-stack web app, a native Android tool, or an IoT/robotics setup.
+
+> [!TIP]
+> **Currently open to Software Engineering & Intern roles** — Jump to [🧠 Tech Stack](#-tech-stack) · [🚀 Featured Projects](#-featured-projects) · [🌐 Connect With Me](#-connect-with-me)
+
+### ⚡ What I Build & Work With
+
+| Track | Focus & Core Stack |
+| :--- | :--- |
+| 👨‍💻 **Engineering** | Information Technology Engineering Student — focused on clean architecture and practical problem-solving. |
+| 📱 **Android Dev** | Native mobile apps built with **Java** & **Kotlin**, designed for smooth UX and real-world performance. |
+| 🌐 **Full-Stack Web** | End-to-end web apps using **HTML, CSS, JavaScript, TypeScript, React, Node.js, Express.js, MongoDB & MySQL**. |
+| 🤖 **Robotics & IoT** | Hardware prototyping, sensors, and bridging physical devices with smart software. |
+| 🚀 **Vision** | Passionate about building futuristic technology that feels fast, intuitive, and useful. |
+
+
 
 ---
 
