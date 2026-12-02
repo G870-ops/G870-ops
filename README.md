@@ -22,8 +22,6 @@
 
 Hey, I'm **Goutam** — an **Information Technology Engineering student** who enjoys turning ideas into fast, working software and hardware prototypes. I care less about buzzwords and more about building things that actually ship, whether that is a full-stack web app, a native Android tool, or an IoT/robotics setup.
 
-> [!TIP]
-> **Currently open to Software Engineering & Intern roles** — Jump to [🧠 Tech Stack](#-tech-stack) · [🚀 Featured Projects](#-featured-projects) · [🌐 Connect With Me](#-connect-with-me)
 
 ### ⚡ What I Build & Work With
 
