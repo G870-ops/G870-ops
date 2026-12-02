@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00334e,100:00ffff&height=200&section=header&text=Goutam%20Gupta&fontSize=52&fontColor=00ffff&animation=twinkling&fontAlignY=38&desc=IT%20Engineer%20%7C%20Full-Stack%20MERN%20%7C%20Android%20%26%20Edge%20AI%20%7C%20Robotics&descAlignY=62&descSize=16"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00334e,100:00ffff&height=200&section=header&text=Goutam%20Gupta&fontSize=52&fontColor=00ffff&animation=twinkling&fontAlignY=38&desc=IT%20Engineer%20%7C%20Full-Stack%20MERN%20%7C%20Android%20and%20Edge%20AI%20%7C%20Robotics&descAlignY=62&descSize=16"/>
 </p>
 
 <h1 align="center">⚡ Goutam Gupta ⚡</h1>
