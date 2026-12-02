@@ -1,11 +1,22 @@
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:00334e,100:00ffff&height=200&section=header&text=Goutam%20Gupta&fontSize=52&fontColor=00ffff&animation=twinkling&fontAlignY=38&desc=IT%20Engineer%20%7C%20Full-Stack%20MERN%20%7C%20Android%20%26%20Edge%20AI%20%7C%20Robotics&descAlignY=62&descSize=16"/>
+</p>
+
 <h1 align="center">⚡ Goutam Gupta ⚡</h1>
 <h3 align="center">🚀 Information Technology Engineer | Android Developer | Full Stack Developer | Robotics Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=28&duration=3000&color=00FFFF&center=true&vCenter=true&width=700&lines=Welcome+to+My+Cyberpunk+GitHub+Profile;Android+Developer;AI+%7C+Robotics+%7C+IoT+Explorer;Open+Source+Contributor;Future+Tech+Innovator"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=24&duration=3000&pause=800&color=00FFFF&center=true&vCenter=true&width=750&lines=Welcome+to+My+Cyberpunk+GitHub+Profile;Full-Stack+MERN+%26+Native+Android+Developer;Building+Real-Time+WebSockets+%26+Edge+AI+Apps;AI+%7C+Robotics+%7C+IoT+Explorer;Open+Source+Contributor+%26+Problem+Solver"/>
 </p>
 
----
+<!-- ==================== LIVE STATUS & QUICK BADGES ==================== -->
+<p align="center">
+  <a href="https://portfolio-goutam-gupta.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Live_Portfolio-00FFFF?style=for-the-badge&logo=vercel&logoColor=000000"/>
+  </a>
+  <img src="https://img.shields.io/badge/Status-Open_to_SDE_%26_Intern_Roles-16a765?style=for-the-badge&logo=statuspage&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Location-West_Bengal%2C_India-0d1117?style=for-the-badge&logo=googlemaps&logoColor=00FFFF"/>
+</p>
 
 # 🌌 About Me
 
